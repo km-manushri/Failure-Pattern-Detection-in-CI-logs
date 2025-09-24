@@ -1,0 +1,11 @@
+[
+  "error",
+  "failed",
+  "exception",
+  "timeout",
+  "cannot find",
+  "not found",
+  "segmentation fault",
+  "build failed",
+  "test failed"
+]
